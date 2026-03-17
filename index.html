@@ -1,0 +1,1160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Product WhatsApp Message</title>
+    <link rel="stylesheet" href="styles.css">
+<script defer data-domain="blackbirdcafe.tiiny.site" src="https://analytics.tiiny.site/js/plausible.js"></script><script type="text/javascript" src="https://tiiny.host/ad-script.js"></script></head>
+<body>
+    <div class="container">
+        <!-- Header with Logo, Name, and Number -->
+        <div class="header">
+            <img src="logo.jpg" alt="Restaurant Logo" class="logo">
+            <div class="contact-info">
+                <p><strong>Brijesh Chavda</strong></p>
+                <p>Phone: 9316676958</p>
+            </div>
+        </div>
+        
+        <h1>Select Food Items and Enter Details</h1>
+        <h3>Minimum Order Per Table 250/-</h3>
+
+        <!-- Textbox for user's name -->
+        <label for="name">Your Name:</label>
+        <input type="text" id="name" placeholder="Enter your name">
+
+        <!-- Textbox for table number (only numbers allowed) -->
+        <label for="tableNumber">Table Number:</label>
+        <input type="number" id="tableNumber" placeholder="Enter table number" min="1">
+
+        <h2>Select Food Items:</h2>
+
+        <!-- Product categories with stepper (quantity selector) -->
+        <div class="product-categories">
+            <!-- Hot Beverages -->
+            <fieldset>
+            <legend>Hot Beverages</legend>
+            <div class="product-item">
+                <label for="espresso">Espresso Coffee - ₹90</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="espressoQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="hotChoco">Hot Choco - ₹100</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="hotChocoQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="hotBournvita">Hot Bournvita - ₹110</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="hotBournvitaQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="hotCappuccino">Hot Cappuccino - ₹120</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="hotCappuccinoQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="hotMocha">Hot Mocha Coffee - ₹130</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="hotMochaQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            </fieldset>
+
+            <!-- Cold Coffee -->
+            <fieldset>
+            <legend>Cold Coffee</legend>
+            <div class="product-item">
+                <label for="coldCoffee">Cold Coffee - ₹90</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="coldCoffeeQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="oreoCoffee">Oreo Coffee - ₹100</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="oreoCoffeeQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="coldChoco">Cold Choco - ₹110</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="coldChocoQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="coldBournvita">Cold Bournvita - ₹110</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="coldBournvitaQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="coldCappuccino">Cold Cappuccino - ₹120</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="coldCappuccinoQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="coldMochaccino">Cold Mochaccino - ₹130</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="coldMochaccinoQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            </fieldset>
+
+            <!-- Mocktails -->
+            <fieldset>
+            <legend>Mocktails</legend>
+            <div class="product-item">
+                <label for="blackCurrant">Black Currant - ₹110</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="blackCurrantQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="strawberry">Strawberry - ₹110</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="strawberryQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="mango">Mango - ₹110</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="mangoQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="kiwi">Kiwi - ₹110</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="kiwiQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="monsterMojito">Monster Mojito - ₹130</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="monsterMojitoQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            </fieldset>
+
+            <!-- Milk Shakes -->
+            <fieldset>
+            <legend>Milk Shake</legend>
+            <div class="product-item">
+                <label for="vanillaMilkShake">Vanilla - ₹100</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="vanillaMilkShakeQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="strawberryMilkShake">Strawberry - ₹110</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="strawberryMilkShakeQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="mangoMilkShake">Mango - ₹110</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="mangoMilkShakeQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="kiwiMilkShake">Kiwi - ₹110</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="kiwiMilkShakeQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="blackCurrentMilkShake">Black Current - ₹130</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="blackCurrentMilkShakeQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="oreoCurrentMilkShake">Oreo Current - ₹130</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="oreoCurrentMilkShakeQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="kitKatCurrentMilkShake">Kit Kat Current - ₹140</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="kitKatCurrentMilkShakeQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="chocolateCurrentMilkShake">Chocolate Current - ₹150</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="chocolateCurrentMilkShakeQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="mixFruitCurrentMilkShake">Mix Fruit Current - ₹150</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="mixFruitCurrentMilkShakeQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="specialMilkShake">Special Milk Shake - ₹160</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="specialMilkShakeQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            </fieldset>
+
+            <!-- Thick Shakes -->
+            <fieldset>
+            <legend>Thick Shake</legend>
+            <div class="product-item">
+                <label for="awesomeOreoThickShake">Awesome Oreo Thick Shake - ₹160</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="awesomeOreoThickShakeQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="crunchyKitKatThickShake">Crunchy Kit Kat Thick Shake - ₹170</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="crunchyKitKatThickShakeQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="chocolateBombThickShake">Chocolate Bomb Thick Shake - ₹160</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="chocolateBombThickShakeQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="brownieThickShake">Brownie Thick Shake - ₹160</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="brownieThickShakeQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="parkCoffeeThickShake">Park Coffee Thick Shake - ₹170</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="parkCoffeeThickShakeQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="strawberryMilkyThickShake">Strawberry Milky Thick Shake - ₹140</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="strawberryMilkyThickShakeQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="mangoMastani">Mango Mastani - ₹140</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="mangoMastaniQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="kiwiCassata">Kiwi Cassata - ₹140</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="kiwiCassataQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="blackCurrent">Black Current - ₹150</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="blackCurrentQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="specialThickShake">Special Thick Shake - ₹180</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="specialThickShakeQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            </fieldset>
+
+            <!-- Pizza -->
+            <fieldset>
+            <legend>Pizza</legend>
+            <div class="product-item">
+                <label for="margherita">Margherita - ₹140</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="margheritaQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="italian">Italian - ₹170</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="italianQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="mexicanChipotle">Mexican Chipotle - ₹170</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="mexicanChipotleQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="tandooriPaneer">Tandoori Paneer Pizza - ₹170</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="tandooriPaneerQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="spicePeriPeri">Spice Peri Peri Pizza - ₹170</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="spicePeriPeriQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+        <label for="americanGarden">American Garden - ₹170</label>
+        <div class="stepper">
+            <button class="decrease">-</button>
+            <span class="quantity" id="americanGardenQty">0</span>
+            <button class="increase">+</button>
+        </div>
+        </div>
+        <div class="product-item">
+            <label for="cheeseLover">Cheese Lover Pizza - ₹200</label>
+            <div class="stepper">
+            <button class="decrease">-</button>
+            <span class="quantity" id="cheeseLoverQty">0</span>
+            <button class="increase">+</button>
+            </div>
+        </div>
+        <div class="product-item">
+            <label for="farmhouse">Farmhouse Pizza - ₹220</label>
+            <div class="stepper">
+            <button class="decrease">-</button>
+            <span class="quantity" id="farmhouseQty">0</span>
+            <button class="increase">+</button>
+            </div>
+        </div>
+        <div class="product-item">
+            <label for="blackBird">Black Bird Pizza - ₹240</label>
+            <div class="stepper">
+            <button class="decrease">-</button>
+            <span class="quantity" id="blackBirdQty">0</span>
+            <button class="increase">+</button>
+            </div>
+        </div>
+            
+            </fieldset>
+            
+            <!-- Maggie & Pasta -->
+            <fieldset>
+            <legend>Maggie & Pasta</legend>
+            <div class="product-item">
+                <label for="masalaMaggi">Masala Maggi - ₹100</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="masalaMaggiQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="tadkaMaggi">Tadka Maggi - ₹110</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="tadkaMaggiQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="vegMaggi">Veg Maggi - ₹110</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="vegMaggiQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="cheeseMaggi">Cheese Maggi - ₹130</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="cheeseMaggiQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="masalaPasta">Masala Pasta - ₹110</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="masalaPastaQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="schezwanPasta">Schezwan Pasta - ₹120</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="schezwanPastaQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="redGravyPasta">Red Gravy Pasta - ₹120</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="redGravyPastaQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="paneerTadkaPasta">Paneer Tadka Pasta - ₹140</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="paneerTadkaPastaQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="cheeseGravyPasta">Cheese Gravy Pasta - ₹150</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="cheeseGravyPastaQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            </fieldset>
+            
+            <!-- Unique Item -->
+            <fieldset>
+            <legend>Unique Item</legend>
+            <div class="product-item">
+                <label for="cheeseBall">Cheese Ball - ₹130</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="cheeseBallQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            </fieldset>
+            
+            <!-- Sandwich -->
+            <fieldset>
+            <legend>Sandwich</legend>
+            <div class="product-item">
+                <label for="cheeseGrillSandwich">Cheese Grill Sandwich - ₹130</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="cheeseGrillSandwichQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="cheeseVegGrill">Cheese Veg Grill - ₹140</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="cheeseVegGrillQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="cheeseOnionGrill">Cheese Onion Grill - ₹130</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="cheeseOnionGrillQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="italianGrillSandwich">Italian Grill Sandwich - ₹150</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="italianGrillSandwichQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="mexicanGrillSandwich">Mexican Grilled Sandwich - ₹160</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="mexicanGrillSandwichQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="tandooriPaneerGrillSandwich">Tandoori Paneer Grill Sandwich - ₹170</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="tandooriPaneerGrillSandwichQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="pizzaSandwich">Pizza Sandwich - ₹190</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="pizzaSandwichQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="jungleePaneerSandwich">Junglee Paneer Sandwich - ₹200</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="jungleePaneerSandwichQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="clubSandwich">Club Sandwich - ₹200</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="clubSandwichQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="blackSirdSpecial">Black Sird Special - ₹240</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="blackSirdSpecialQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            </fieldset>
+            
+            <!-- Burger -->
+            <fieldset>
+            <legend>Burger</legend>
+            <div class="product-item">
+                <label for="vegBurger">Veg Burger - ₹90</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="vegBurgerQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="cheeseMayoBurger">Cheese Mayo Burger - ₹100</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="cheeseMayoBurgerQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="cheesePeriPeriBurger">Cheese Peri Peri Burger - ₹110</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="cheesePeriPeriBurgerQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="cheeseSchezwanBurger">Cheese Schezwan Burger - ₹110</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="cheeseSchezwanBurgerQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="bbqBurger">BBQ Burger - ₹110</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="bbqBurgerQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="specialBurger">Special Burger - ₹130</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="specialBurgerQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            </fieldset>
+            
+           <!-- Cold Drink -->
+          <fieldset>
+              <legend>Cold Drink</legend>
+              <div class="product-item">
+              <label for="waterBottle">Water Bottle - ₹30</label>
+              <div class="stepper">
+                  <button class="decrease">-</button>
+                  <span class="quantity" id="waterBottleQty">0</span>
+                  <button class="increase">+</button>
+              </div>
+              </div>
+              <div class="product-item">
+              <label for="pepsi">Pepsi - ₹40</label>
+              <div class="stepper">
+                  <button class="decrease">-</button>
+                  <span class="quantity" id="pepsiQty">0</span>
+                  <button class="increase">+</button>
+              </div>
+              </div>
+              <div class="product-item">
+              <label for="sprite">Sprite - ₹40</label>
+              <div class="stepper">
+                  <button class="decrease">-</button>
+                  <span class="quantity" id="spriteQty">0</span>
+                  <button class="increase">+</button>
+              </div>
+              </div>
+              <div class="product-item">
+        <label for="coolberg">Coolberg - ₹150</label>
+        <div class="stepper">
+            <button class="decrease">-</button>
+            <span class="quantity" id="coolbergQty">0</span>
+            <button class="increase">+</button>
+        </div>
+        </div>
+            <div class="product-item">
+              <label for="RedBull">RedBull - ₹130</label>
+              <div class="stepper">
+                  <button class="decrease">-</button>
+                  <span class="quantity" id="redBullQty">0</span>
+                  <button class="increase">+</button>
+              </div>
+            </div>
+          </fieldset>
+
+            
+            <!-- French Fries -->
+            <fieldset>
+            <legend>French Fries</legend>
+            <div class="product-item">
+                <label for="saltedFrenchFries">Salted French Fries - ₹110</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="saltedFrenchFriesQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="periPeriFrenchFries">Peri Peri French Fries - ₹120</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="periPeriFrenchFriesQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="deepMayoFrenchFries">Deep Mayo French Fries - ₹140</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="deepMayoFrenchFriesQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="deepThousandFrenchFries">Deep Thousand French Fries - ₹160</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="deepThousandFrenchFriesQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="cheeseLoadedFrenchFries">Cheese Loaded French Fries - ₹190</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="cheeseLoadedFrenchFriesQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            </fieldset>
+            
+            <!-- Garlic Bread -->
+            <fieldset>
+            <legend>Garlic Bread</legend>
+            <div class="product-item">
+                <label for="garlicBread">Garlic Bread - ₹100</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="garlicBreadQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="cheeseGarlicBread">Cheese Garlic Bread - ₹110</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="cheeseGarlicBreadQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="italianGarlicBread">Italian Garlic Bread - ₹120</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="italianGarlicBreadQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            </fieldset>
+            
+            <!-- Combo -->
+            <fieldset>
+            <legend>Combo</legend>
+            <div class="product-item">
+                <label for="meggieCokeCombo">Meggie + Coke - ₹120</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="meggieCokeComboQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="pastaCokeCombo">Pasta + Coke - ₹130</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="pastaCokeComboQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="burgerFriesCokeCombo">Burger + Fries + Coke - ₹190</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="burgerFriesCokeComboQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="burgerGarlicBreadCokeCombo">Burger + Garlic Bread + Coke - ₹190</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="burgerGarlicBreadCokeComboQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="burgerSandwichCokeCombo">Burger + Sandwich + Coke - ₹220</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="burgerSandwichCokeComboQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="burgerPizzaCokeCombo">Burger + Pizza + Coke - ₹230</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="burgerPizzaCokeComboQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="sandwichGarlicBreadCokeCombo">Sandwich + Garlic Bread + Coke - ₹270</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="sandwichGarlicBreadCokeComboQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="pizzaFriesMocktailsCombo">Pizza + Fries + Mocktails - ₹290</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="pizzaFriesMocktailsComboQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="pizzaSandwichMocktailsCombo">Pizza + Sandwich + Mocktails - ₹290</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="pizzaSandwichMocktailsComboQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="product-item">
+                <label for="pizzaGarlicBreadMocktailsCombo">Pizza + Garlic Bread + Mocktails - ₹270</label>
+                <div class="stepper">
+                <button class="decrease">-</button>
+                <span class="quantity" id="pizzaGarlicBreadMocktailsComboQty">0</span>
+                <button class="increase">+</button>
+                </div>
+            </div>
+            </fieldset> 
+
+
+        </div>
+
+        <!-- Total Price Display -->
+        <p>Total Price: ₹<span id="totalPrice">0</span></p>
+
+        <!-- Send Button -->
+        <button id="sendButton">Send Message</button>
+
+	<h3>Powered by- JP Solutions</h3>
+        <h3>jainishprajapati982@gmail.com</h3>
+    </div>
+
+    <!-- JavaScript to handle stepper and sending WhatsApp message -->
+    <script>
+    // Function to calculate and update the total price
+    function updateTotal() {
+        const items = [
+            { id: 'espressoQty', name: 'Espresso Coffee', price: 90 },
+        { id: 'hotChocoQty', name: 'Hot Choco', price: 100 },
+        { id: 'hotBournvitaQty', name: 'Hot Bournvita', price: 110 },
+        { id: 'hotCappuccinoQty', name: 'Hot Cappuccino', price: 120 },
+        { id: 'hotMochaQty', name: 'Hot Mocha Coffee', price: 130 },
+        { id: 'coldCoffeeQty', name: 'Cold Coffee', price: 90 },
+        { id: 'oreoCoffeeQty', name: 'Oreo Coffee', price: 100 },
+        { id: 'coldChocoQty', name: 'Cold Choco', price: 110 },
+        { id: 'coldBournvitaQty', name: 'Cold Bournvita', price: 110 },
+        { id: 'coldCappuccinoQty', name: 'Cold Cappuccino', price: 120 },
+        { id: 'coldMochaccinoQty', name: 'Cold Mochaccino', price: 130 },
+        { id: 'blackCurrantQty', name: 'Black Currant', price: 110 },
+        { id: 'strawberryQty', name: 'Strawberry', price: 110 },
+        { id: 'mangoQty', name: 'Mango', price: 110 },
+        { id: 'kiwiQty', name: 'Kiwi', price: 110 },
+        { id: 'monsterMojitoQty', name: 'Monster Mojito', price: 130 },
+        { id: 'vanillaMilkShakeQty', name: 'Vanilla', price: 100 },
+        { id: 'strawberryMilkShakeQty', name: 'Strawberry Milk Shake', price: 110 },
+        { id: 'mangoMilkShakeQty', name: 'Mango Milk Shake', price: 110 },
+        { id: 'kiwiMilkShakeQty', name: 'Kiwi Milk Shake', price: 110 },
+        { id: 'blackCurrentMilkShakeQty', name: 'Black Current Milk Shake', price: 130 },
+        { id: 'oreoCurrentMilkShakeQty', name: 'Oreo Current Milk Shake', price: 130 },
+        { id: 'kitKatCurrentMilkShakeQty', name: 'Kit Kat Milk Shake', price: 140 },
+        { id: 'chocolateCurrentMilkShakeQty', name: 'Chocolate Milk Shake', price: 150 },
+        { id: 'mixFruitCurrentMilkShakeQty', name: 'Mix Fruit Milk Shake', price: 150 },
+        { id: 'specialMilkShakeQty', name: 'Special Milk Shake', price: 160 },
+         // Thick Shakes
+        { id: 'awesomeOreoThickShakeQty', name: 'Awesome Oreo Thick Shake', price: 160 },
+        { id: 'crunchyKitKatThickShakeQty', name: 'Crunchy Kit Kat Thick Shake', price: 170 },
+        { id: 'chocolateBombThickShakeQty', name: 'Chocolate Bomb Thick Shake', price: 160 },
+        { id: 'brownieThickShakeQty', name: 'Brownie Thick Shake', price: 160 },
+        { id: 'parkCoffeeThickShakeQty', name: 'Park Coffee Thick Shake', price: 170 },
+        { id: 'strawberryMilkyThickShakeQty', name: 'Strawberry Milky Thick Shake', price: 140 },
+        { id: 'mangoMastaniQty', name: 'Mango Mastani', price: 140 },
+        { id: 'kiwiCassataQty', name: 'Kiwi Cassata', price: 140 },
+        { id: 'blackCurrentQty', name: 'Black Current', price: 150 },
+        { id: 'specialThickShakeQty', name: 'Special Thick Shake', price: 180 },
+
+        // Pizza
+        { id: 'margheritaQty', name: 'Margherita Pizza', price: 140 },
+        { id: 'italianQty', name: 'Italian Pizza', price: 170 },
+        { id: 'mexicanChipotleQty', name: 'Mexican Chipotle Pizza', price: 170 },
+        { id: 'tandooriPaneerQty', name: 'Tandoori Paneer Pizza', price: 170 },
+        { id: 'spicePeriPeriQty', name: 'Spice Peri Peri Pizza', price: 170 },
+        { id: 'americanGardenQty', name: 'American Garden Pizza', price: 170 },
+        { id: 'cheeseLoverQty', name: 'Cheese Lover Pizza', price: 200 },
+        { id: 'farmhouseQty', name: 'Farmhouse Pizza', price: 220 },
+        { id: 'blackBirdQty', name: 'Black Bird Pizza', price: 240 },
+
+        // Maggie & Pasta
+        { id: 'masalaMaggiQty', name: 'Masala Maggi', price: 100 },
+        { id: 'tadkaMaggiQty', name: 'Tadka Maggi', price: 110 },
+        { id: 'vegMaggiQty', name: 'Veg Maggi', price: 110 },
+        { id: 'cheeseMaggiQty', name: 'Cheese Maggi', price: 130 },
+        { id: 'masalaPastaQty', name: 'Masala Pasta', price: 110 },
+        { id: 'schezwanPastaQty', name: 'Schezwan Pasta', price: 120 },
+        { id: 'redGravyPastaQty', name: 'Red Gravy Pasta', price: 120 },
+        { id: 'paneerTadkaPastaQty', name: 'Paneer Tadka Pasta', price: 140 },
+        { id: 'cheeseGravyPastaQty', name: 'Cheese Gravy Pasta', price: 150 },
+
+        // Unique Item
+        { id: 'cheeseBallQty', name: 'Cheese Ball', price: 130 },
+
+        // Sandwich
+        { id: 'cheeseGrillSandwichQty', name: 'Cheese Grill Sandwich', price: 130 },
+        { id: 'cheeseVegGrillQty', name: 'Cheese Veg Grill', price: 140 },
+        { id: 'cheeseOnionGrillQty', name: 'Cheese Onion Grill', price: 130 },
+        { id: 'italianGrillSandwichQty', name: 'Italian Grill Sandwich', price: 150 },
+        { id: 'mexicanGrillSandwichQty', name: 'Mexican Grilled Sandwich', price: 160 },
+        { id: 'tandooriPaneerGrillSandwichQty', name: 'Tandoori Paneer Grill Sandwich', price: 170 },
+        { id: 'pizzaSandwichQty', name: 'Pizza Sandwich', price: 190 },
+        { id: 'jungleePaneerSandwichQty', name: 'Junglee Paneer Sandwich', price: 200 },
+        { id: 'clubSandwichQty', name: 'Club Sandwich', price: 200 },
+        { id: 'blackSirdSpecialQty', name: 'Black Sird Special Sandwich', price: 240 },
+        { id: 'vegBurgerQty', name: 'Veg Burger', price: 90 },
+        { id: 'cheeseMayoBurgerQty', name: 'Cheese Mayo Burger', price: 100 },
+        { id: 'cheesePeriPeriBurgerQty', name: 'Cheese Peri Peri Burger', price: 110 },
+        { id: 'cheeseSchezwanBurgerQty', name: 'Cheese Schezwan Burger', price: 110 },
+        { id: 'bbqBurgerQty', name: 'BBQ Burger', price: 110 },
+        { id: 'specialBurgerQty', name: 'Special Burger', price: 130 },
+        { id: 'waterBottleQty', name: 'Water Bottle', price: 30 },
+        { id: 'pepsiQty', name: 'Pepsi', price: 40 },
+        { id: 'spriteQty', name: 'Sprite', price: 40 },
+        { id: 'coolbergQty', name: 'Coolberg', price: 150 },
+        { id: 'redBullQty', name: 'RedBull', price: 130 },
+        { id: 'saltedFrenchFriesQty', name: 'Salted French Fries', price: 110 },
+        { id: 'periPeriFrenchFriesQty', name: 'Peri Peri French Fries', price: 120 },
+        { id: 'deepMayoFrenchFriesQty', name: 'Deep Mayo French Fries', price: 140 },
+        { id: 'deepThousandFrenchFriesQty', name: 'Deep Thousand French Fries', price: 160 },
+        { id: 'cheeseLoadedFrenchFriesQty', name: 'Cheese Loaded French Fries', price: 190 },
+        { id: 'garlicBreadQty', name: 'Garlic Bread', price: 100 },
+        { id: 'cheeseGarlicBreadQty', name: 'Cheese Garlic Bread', price: 110 },
+        { id: 'italianGarlicBreadQty', name: 'Italian Garlic Bread', price: 120 },
+        { id: 'meggieCokeComboQty', name: 'Meggie + Coke', price: 120 },
+        { id: 'pastaCokeComboQty', name: 'Pasta + Coke', price: 130 },
+        { id: 'burgerFriesCokeComboQty', name: 'Burger + Fries + Coke', price: 190 },
+        { id: 'burgerGarlicBreadCokeComboQty', name: 'Burger + Garlic Bread + Coke', price: 190 },
+        { id: 'burgerSandwichCokeComboQty', name: 'Burger + Sandwich + Coke', price: 220 },
+        { id: 'burgerPizzaCokeComboQty', name: 'Burger + Pizza + Coke', price: 230 },
+        { id: 'sandwichGarlicBreadCokeComboQty', name: 'Sandwich + Garlic Bread + Coke', price: 270 },
+        { id: 'pizzaFriesMocktailsComboQty', name: 'Pizza + Fries + Mocktails', price: 290 },
+        { id: 'pizzaSandwichMocktailsComboQty', name: 'Pizza + Sandwich + Mocktails', price: 290 },
+        { id: 'pizzaGarlicBreadMocktailsComboQty', name: 'Pizza + Garlic Bread + Mocktails', price: 270 },
+    ];
+
+        let total = 0;
+
+        items.forEach(item => {
+            const qty = parseInt(document.getElementById(item.id).innerText) || 0;
+            total += qty * item.price;
+        });
+
+        document.getElementById('totalPrice').innerText = total;
+    }
+
+    // Event listeners for quantity steppers
+    document.querySelectorAll('.stepper').forEach(stepper => {
+        const decreaseButton = stepper.querySelector('.decrease');
+        const increaseButton = stepper.querySelector('.increase');
+        const quantitySpan = stepper.querySelector('.quantity');
+
+        decreaseButton.addEventListener('click', function() {
+            let quantity = parseInt(quantitySpan.innerText) || 0;
+            if (quantity > 0) {
+                quantity--;
+                quantitySpan.innerText = quantity;
+                updateTotal(); // Update total after quantity change
+            }
+        });
+
+        increaseButton.addEventListener('click', function() {
+            let quantity = parseInt(quantitySpan.innerText) || 0;
+            quantity++;
+            quantitySpan.innerText = quantity;
+            updateTotal(); // Update total after quantity change
+        });
+    });
+
+    // Event listener for the send button
+    document.getElementById('sendButton').addEventListener('click', function() {
+        const name = document.getElementById('name').value.trim();
+        const tableNumber = document.getElementById('tableNumber').value.trim();
+        const selectedItems = [];
+        const totalPrice = parseInt(document.getElementById('totalPrice').innerText) || 0;
+
+        // List of food items and prices
+        const items = [
+            { id: 'espressoQty', name: 'Espresso Coffee', price: 90 },
+        { id: 'hotChocoQty', name: 'Hot Choco', price: 100 },
+        { id: 'hotBournvitaQty', name: 'Hot Bournvita', price: 110 },
+        { id: 'hotCappuccinoQty', name: 'Hot Cappuccino', price: 120 },
+        { id: 'hotMochaQty', name: 'Hot Mocha Coffee', price: 130 },
+        { id: 'coldCoffeeQty', name: 'Cold Coffee', price: 90 },
+        { id: 'oreoCoffeeQty', name: 'Oreo Coffee', price: 100 },
+        { id: 'coldChocoQty', name: 'Cold Choco', price: 110 },
+        { id: 'coldBournvitaQty', name: 'Cold Bournvita', price: 110 },
+        { id: 'coldCappuccinoQty', name: 'Cold Cappuccino', price: 120 },
+        { id: 'coldMochaccinoQty', name: 'Cold Mochaccino', price: 130 },
+        { id: 'blackCurrantQty', name: 'Black Currant (Mocktail)', price: 110 },
+        { id: 'strawberryQty', name: 'Strawberry (Mocktail)', price: 110 },
+        { id: 'mangoQty', name: 'Mango (Mocktail)', price: 110 },
+        { id: 'kiwiQty', name: 'Kiwi (Mocktail)', price: 110 },
+        { id: 'monsterMojitoQty', name: 'Monster Mojito (Mocktail)', price: 130 },
+        { id: 'vanillaMilkShakeQty', name: 'Vanilla Milk Shake', price: 100 },
+        { id: 'strawberryMilkShakeQty', name: 'Strawberry Milk Shake', price: 110 },
+        { id: 'mangoMilkShakeQty', name: 'Mango Milk Shake', price: 110 },
+        { id: 'kiwiMilkShakeQty', name: 'Kiwi Milk Shake', price: 110 },
+        { id: 'blackCurrentMilkShakeQty', name: 'Black Current Milk Shake', price: 130 },
+        { id: 'oreoCurrentMilkShakeQty', name: 'Oreo Current Milk Shake', price: 130 },
+        { id: 'kitKatCurrentMilkShakeQty', name: 'Kit Kat Milk Shake', price: 140 },
+        { id: 'chocolateCurrentMilkShakeQty', name: 'Chocolate Milk Shake', price: 150 },
+        { id: 'mixFruitCurrentMilkShakeQty', name: 'Mix Fruit Milk Shake', price: 150 },
+        { id: 'specialMilkShakeQty', name: 'Special Milk Shake', price: 160 },
+         // Thick Shakes
+        { id: 'awesomeOreoThickShakeQty', name: 'Awesome Oreo Thick Shake', price: 160 },
+        { id: 'crunchyKitKatThickShakeQty', name: 'Crunchy Kit Kat Thick Shake', price: 170 },
+        { id: 'chocolateBombThickShakeQty', name: 'Chocolate Bomb Thick Shake', price: 160 },
+        { id: 'brownieThickShakeQty', name: 'Brownie Thick Shake', price: 160 },
+        { id: 'parkCoffeeThickShakeQty', name: 'Park Coffee Thick Shake', price: 170 },
+        { id: 'strawberryMilkyThickShakeQty', name: 'Strawberry Milky Thick Shake', price: 140 },
+        { id: 'mangoMastaniQty', name: 'Mango Mastani', price: 140 },
+        { id: 'kiwiCassataQty', name: 'Kiwi Cassata', price: 140 },
+        { id: 'blackCurrentQty', name: 'Black Current', price: 150 },
+        { id: 'specialThickShakeQty', name: 'Special Thick Shake', price: 180 },
+
+        // Pizza
+        { id: 'margheritaQty', name: 'Margherita Pizza', price: 140 },
+        { id: 'italianQty', name: 'Italian Pizza', price: 170 },
+        { id: 'mexicanChipotleQty', name: 'Mexican Chipotle Pizza', price: 170 },
+        { id: 'tandooriPaneerQty', name: 'Tandoori Paneer Pizza', price: 170 },
+        { id: 'spicePeriPeriQty', name: 'Spice Peri Peri Pizza', price: 170 },
+        { id: 'americanGardenQty', name: 'American Garden Pizza', price: 170 },
+        { id: 'cheeseLoverQty', name: 'Cheese Lover Pizza', price: 200 },
+        { id: 'farmhouseQty', name: 'Farmhouse Pizza', price: 220 },
+        { id: 'blackBirdQty', name: 'Black Bird Pizza', price: 240 },
+
+        // Maggie & Pasta
+        { id: 'masalaMaggiQty', name: 'Masala Maggi', price: 100 },
+        { id: 'tadkaMaggiQty', name: 'Tadka Maggi', price: 110 },
+        { id: 'vegMaggiQty', name: 'Veg Maggi', price: 110 },
+        { id: 'cheeseMaggiQty', name: 'Cheese Maggi', price: 130 },
+        { id: 'masalaPastaQty', name: 'Masala Pasta', price: 110 },
+        { id: 'schezwanPastaQty', name: 'Schezwan Pasta', price: 120 },
+        { id: 'redGravyPastaQty', name: 'Red Gravy Pasta', price: 120 },
+        { id: 'paneerTadkaPastaQty', name: 'Paneer Tadka Pasta', price: 140 },
+        { id: 'cheeseGravyPastaQty', name: 'Cheese Gravy Pasta', price: 150 },
+
+        // Unique Item
+        { id: 'cheeseBallQty', name: 'Cheese Ball', price: 130 },
+
+        // Sandwich
+        { id: 'cheeseGrillSandwichQty', name: 'Cheese Grill Sandwich', price: 130 },
+        { id: 'cheeseVegGrillQty', name: 'Cheese Veg Grill', price: 140 },
+        { id: 'cheeseOnionGrillQty', name: 'Cheese Onion Grill', price: 130 },
+        { id: 'italianGrillSandwichQty', name: 'Italian Grill Sandwich', price: 150 },
+        { id: 'mexicanGrillSandwichQty', name: 'Mexican Grilled Sandwich', price: 160 },
+        { id: 'tandooriPaneerGrillSandwichQty', name: 'Tandoori Paneer Grill Sandwich', price: 170 },
+        { id: 'pizzaSandwichQty', name: 'Pizza Sandwich', price: 190 },
+        { id: 'jungleePaneerSandwichQty', name: 'Junglee Paneer Sandwich', price: 200 },
+        { id: 'clubSandwichQty', name: 'Club Sandwich', price: 200 },
+        { id: 'blackSirdSpecialQty', name: 'Black Sird Special Sandwich', price: 240 },
+        { id: 'vegBurgerQty', name: 'Veg Burger', price: 90 },
+        { id: 'cheeseMayoBurgerQty', name: 'Cheese Mayo Burger', price: 100 },
+        { id: 'cheesePeriPeriBurgerQty', name: 'Cheese Peri Peri Burger', price: 110 },
+        { id: 'cheeseSchezwanBurgerQty', name: 'Cheese Schezwan Burger', price: 110 },
+        { id: 'bbqBurgerQty', name: 'BBQ Burger', price: 110 },
+        { id: 'specialBurgerQty', name: 'Special Burger', price: 130 },
+        { id: 'waterBottleQty', name: 'Water Bottle', price: 30 },
+        { id: 'pepsiQty', name: 'Pepsi', price: 40 },
+        { id: 'spriteQty', name: 'Sprite', price: 40 },
+        { id: 'coolbergQty', name: 'Coolberg', price: 150 },
+        { id: 'redBullQty', name: 'RedBull', price: 130 },
+        { id: 'saltedFrenchFriesQty', name: 'Salted French Fries', price: 110 },
+        { id: 'periPeriFrenchFriesQty', name: 'Peri Peri French Fries', price: 120 },
+        { id: 'deepMayoFrenchFriesQty', name: 'Deep Mayo French Fries', price: 140 },
+        { id: 'deepThousandFrenchFriesQty', name: 'Deep Thousand French Fries', price: 160 },
+        { id: 'cheeseLoadedFrenchFriesQty', name: 'Cheese Loaded French Fries', price: 190 },
+        { id: 'garlicBreadQty', name: 'Garlic Bread', price: 100 },
+        { id: 'cheeseGarlicBreadQty', name: 'Cheese Garlic Bread', price: 110 },
+        { id: 'italianGarlicBreadQty', name: 'Italian Garlic Bread', price: 120 },
+        { id: 'meggieCokeComboQty', name: 'Meggie + Coke', price: 120 },
+        { id: 'pastaCokeComboQty', name: 'Pasta + Coke', price: 130 },
+        { id: 'burgerFriesCokeComboQty', name: 'Burger + Fries + Coke', price: 190 },
+        { id: 'burgerGarlicBreadCokeComboQty', name: 'Burger + Garlic Bread + Coke', price: 190 },
+        { id: 'burgerSandwichCokeComboQty', name: 'Burger + Sandwich + Coke', price: 220 },
+        { id: 'burgerPizzaCokeComboQty', name: 'Burger + Pizza + Coke', price: 230 },
+        { id: 'sandwichGarlicBreadCokeComboQty', name: 'Sandwich + Garlic Bread + Coke', price: 270 },
+        { id: 'pizzaFriesMocktailsComboQty', name: 'Pizza + Fries + Mocktails', price: 290 },
+        { id: 'pizzaSandwichMocktailsComboQty', name: 'Pizza + Sandwich + Mocktails', price: 290 },
+        { id: 'pizzaGarlicBreadMocktailsComboQty', name: 'Pizza + Garlic Bread + Mocktails', price: 270 },
+    ];
+
+        // Loop through the items to check quantities and generate the order
+        items.forEach(item => {
+            const qty = parseInt(document.getElementById(item.id).innerText) || 0;
+            if (qty > 0) {
+                selectedItems.push(`${item.name} (x${qty}) - ₹${item.price * qty}`);
+            }
+        });
+        
+        if (name === '' || tableNumber === '') {
+                alert('Please Enter Your Name and Table No.');
+                return;
+            }
+
+        if (selectedItems.length === 0) {
+            alert('Please select at least one product.');
+            return;
+        }
+
+        // Generate the WhatsApp message
+        const message = encodeURIComponent(`Hello, my name is ${name}. My table number is ${tableNumber}. I am ordering the following items:\n${selectedItems.join('\n')}\nTotal: ₹${totalPrice}`);
+        const phoneNumber = '919316676958';
+
+        const url = `https://wa.me/${phoneNumber}?text=${message}`;
+
+ 	window.open(url, '_blank');
+   	    });
+
+    // Initialize the total price on page load
+    updateTotal();
+</script>
+</body>
+</html>

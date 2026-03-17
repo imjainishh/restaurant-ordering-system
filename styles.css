@@ -1,0 +1,215 @@
+/* General styles for body, form, etc. */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    margin: 0;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.container {
+    background: white;
+    padding: 20px;
+    max-width: 95%;  /* Use a percentage for better responsiveness */
+    margin: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    box-sizing: border-box;
+}
+
+/* Header Styling */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.logo {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+.contact-info {
+    text-align: right;
+}
+
+/* Label and input styles */
+label {
+    display: inline-block;
+    margin-bottom: 10px;
+    width: 100%; /* Full width for mobile */
+}
+
+h1, h2, h3, legend {
+    font-weight: bold;
+    text-align: center;
+}
+
+input[type="text"], input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+    box-sizing: border-box;
+}
+
+/* Quantity stepper styles */
+.product-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.stepper {
+    display: flex;
+    align-items: center;
+    background-color: #28a745;
+    border-radius: 5px;
+    padding: 0;
+    height: 30px;
+    width: auto;
+}
+
+.stepper button {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1rem;
+    padding: 0 10px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.stepper button:hover {
+    background-color: #1f8035;
+}
+
+.stepper .quantity {
+    font-size: 1rem;
+    color: white;
+    padding: 0 10px;
+}
+
+/* Send button styles */
+button {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    font-size: 1.1rem;
+    background-color: #25D366;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#sendButton {
+    margin-top: 20px; /* Existing space above the button */
+    margin-bottom: 20px; /* Add more space below the button */
+}
+
+button:hover {
+    background-color: #1DA851;
+}
+
+/* Responsive design adjustments */
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+        max-width: 90%;
+    }
+
+    input[type="text"], input[type="number"] {
+        font-size: 1rem;
+        padding: 10px;
+    }
+
+    button {
+        font-size: 1rem;
+        padding: 10px;
+    }
+
+    .stepper button {
+        font-size: 0.9rem;
+        padding: 0 8px;
+    }
+
+    label {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 10px;
+        max-width: 100%;
+    }
+
+    .product-item {
+        flex-direction: column;  /* Stack elements on smaller screens */
+        align-items: flex-start;
+    }
+
+    .stepper {
+        margin-top: 10px;
+        justify-content: space-between;
+        width: 100px;
+    }
+
+    .stepper button {
+        font-size: 0.8rem;
+        padding: 0 5px;
+    }
+
+    .stepper .quantity {
+        font-size: 0.9rem;
+    }
+
+    input[type="text"], input[type="number"] {
+        font-size: 0.9rem;
+        padding: 8px;
+    }
+
+    button {
+        font-size: 0.9rem;
+        padding: 10px;
+    }
+
+    label {
+        font-size: 0.9rem;
+    }
+}
+
+@media (min-width: 1200px) {
+    .container {
+        max-width: 600px; /* Limit width for very large screens *
+    }
+
+    .stepper {
+        height: 35px;
+    }
+
+    .stepper button {
+        font-size: 1.1rem;
+    }
+
+    .stepper .quantity {
+        font-size: 1.1rem;
+    }
+
+    input[type="text"], input[type="number"] {
+        font-size: 1.1rem;
+        padding: 12px;
+    }
+
+    button {
+        font-size: 1.2rem;
+        padding: 14px;
+    }
+}
